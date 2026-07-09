@@ -1,0 +1,1129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>3-Vinylphenol (m-VP) — Market Intelligence Report</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Segoe UI',Arial,sans-serif;background:#f0f2f5;color:#1a1a2e;display:flex;min-height:100vh}
+
+/* ── SIDEBAR ── */
+#sidebar{width:260px;min-height:100vh;background:#0d1b2a;color:#e0e6ef;position:fixed;top:0;left:0;bottom:0;display:flex;flex-direction:column;z-index:100;overflow-y:auto}
+.sb-brand{padding:24px 20px 16px;border-bottom:1px solid rgba(255,255,255,0.08)}
+.sb-brand .company{font-size:13px;font-weight:700;letter-spacing:2px;color:#4fc3f7;text-transform:uppercase}
+.sb-brand .division{font-size:11px;color:#78909c;margin-top:2px}
+.sb-meta{padding:14px 20px;background:rgba(79,195,247,0.07);border-bottom:1px solid rgba(255,255,255,0.06);font-size:11px;color:#90a4ae;line-height:1.8}
+.sb-meta span{color:#b0bec5;font-weight:600}
+.sb-nav{flex:1;padding:10px 0}
+.sb-group-label{padding:14px 20px 6px;font-size:10px;font-weight:700;letter-spacing:1.5px;color:#4fc3f7;text-transform:uppercase}
+.sb-nav a{display:flex;align-items:center;gap:10px;padding:8px 20px;font-size:12.5px;color:#b0bec5;text-decoration:none;transition:all .15s;border-left:3px solid transparent}
+.sb-nav a:hover,.sb-nav a.active{background:rgba(79,195,247,0.1);color:#fff;border-left-color:#4fc3f7}
+.sb-nav a .num{background:rgba(79,195,247,0.15);color:#4fc3f7;font-size:10px;font-weight:700;padding:2px 6px;border-radius:3px;min-width:22px;text-align:center}
+.sb-download{padding:16px 20px;border-top:1px solid rgba(255,255,255,0.08)}
+.sb-download button{width:100%;padding:10px;background:linear-gradient(135deg,#1565c0,#0d47a1);color:#fff;border:none;border-radius:6px;font-size:13px;font-weight:600;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px;transition:opacity .2s}
+.sb-download button:hover{opacity:.85}
+
+/* ── MAIN CONTENT ── */
+#main{margin-left:260px;flex:1;min-width:0}
+
+/* HERO */
+.hero{background:linear-gradient(135deg,#0d1b2a 0%,#1a2f4a 50%,#0d3356 100%);color:#fff;padding:48px 56px 40px}
+.hero-tag{font-size:11px;font-weight:700;letter-spacing:2px;color:#4fc3f7;text-transform:uppercase;margin-bottom:12px}
+.hero h1{font-size:42px;font-weight:800;letter-spacing:-0.5px;line-height:1.1;margin-bottom:6px}
+.hero h1 span{color:#4fc3f7}
+.hero-sub{font-size:15px;color:#90a4ae;margin-bottom:28px;max-width:640px;line-height:1.6}
+.hero-badges{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:32px}
+.hbadge{background:rgba(79,195,247,0.12);border:1px solid rgba(79,195,247,0.3);color:#b3e5fc;font-size:12px;padding:4px 12px;border-radius:4px;font-weight:500}
+.kpi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px}
+.kpi{background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:10px;padding:16px 18px}
+.kpi .kv{font-size:24px;font-weight:800;color:#fff;margin-bottom:2px}
+.kpi .kv.green{color:#69f0ae}
+.kpi .kv.amber{color:#ffcc02}
+.kpi .kv.red{color:#ff6b6b}
+.kpi .kv.blue{color:#4fc3f7}
+.kpi .kl{font-size:11px;color:#78909c;line-height:1.4}
+
+/* CONTENT AREA */
+.content{padding:0 56px 60px}
+
+/* SECTION */
+.section{margin-top:52px;scroll-margin-top:20px}
+.sec-header{display:flex;align-items:center;gap:14px;margin-bottom:24px;padding-bottom:14px;border-bottom:2px solid #e3e8f0}
+.sec-num{background:linear-gradient(135deg,#1565c0,#0d47a1);color:#fff;font-size:13px;font-weight:800;width:36px;height:36px;border-radius:8px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.sec-title{font-size:22px;font-weight:700;color:#0d1b2a}
+.sec-title span{color:#1565c0}
+
+/* CARDS */
+.card{background:#fff;border:1px solid #e3e8f0;border-radius:10px;padding:22px 24px;margin-bottom:18px;box-shadow:0 1px 4px rgba(0,0,0,0.05)}
+.card h3{font-size:14px;font-weight:700;color:#1565c0;margin-bottom:14px;padding-bottom:8px;border-bottom:1px solid #e8edf5;display:flex;align-items:center;gap:8px}
+.card h3::before{content:'';display:block;width:3px;height:14px;background:#1565c0;border-radius:2px}
+
+/* PROPERTY GRID */
+.prop-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-bottom:16px}
+.prop-card{background:#f8fafc;border:1px solid #e3e8f0;border-radius:8px;padding:12px 14px}
+.prop-card .pl{font-size:10px;color:#78909c;text-transform:uppercase;letter-spacing:.8px;margin-bottom:3px}
+.prop-card .pv{font-size:13.5px;font-weight:600;color:#1a1a2e}
+
+/* TABLES */
+.tbl-wrap{overflow-x:auto;margin:10px 0}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th{background:#1565c0;color:#fff;padding:10px 13px;text-align:left;font-weight:600;font-size:12px;white-space:nowrap}
+td{padding:9px 13px;border-bottom:1px solid #eef1f6;vertical-align:top;line-height:1.5}
+tr:nth-child(even) td{background:#f8fafc}
+tr:hover td{background:#eef4fb}
+.india-row td{background:#fff8e1 !important;border-left:3px solid #f9a825}
+.india-row:hover td{background:#fff3cd !important}
+
+/* TAGS */
+.tag{display:inline-block;padding:2px 8px;border-radius:12px;font-size:11px;font-weight:600;margin:1px}
+.t-blue{background:#e3f2fd;color:#1565c0}
+.t-green{background:#e8f5e9;color:#2e7d32}
+.t-amber{background:#fff8e1;color:#f57f17}
+.t-red{background:#ffebee;color:#c62828}
+.t-gray{background:#f5f5f5;color:#616161}
+.t-teal{background:#e0f7fa;color:#00695c}
+
+/* SWOT */
+.swot{display:grid;grid-template-columns:1fr 1fr;border-radius:10px;overflow:hidden;border:1px solid #e3e8f0;margin:10px 0}
+.swot-cell{padding:18px 20px}
+.swot-cell h4{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.8px;margin-bottom:10px}
+.swot-cell ul{padding-left:16px;font-size:12.5px;line-height:1.7}
+.sw-s{background:#e8f5e9;border-right:1px solid #c8e6c9;border-bottom:1px solid #c8e6c9}
+.sw-s h4{color:#2e7d32}
+.sw-w{background:#ffebee;border-bottom:1px solid #ffcdd2}
+.sw-w h4{color:#c62828}
+.sw-o{background:#e3f2fd;border-right:1px solid #bbdefb}
+.sw-o h4{color:#1565c0}
+.sw-t{background:#fff8e1}
+.sw-t h4{color:#f57f17}
+
+/* PORTER */
+.porter-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:10px 0}
+.porter-card{background:#fff;border:1px solid #e3e8f0;border-radius:8px;padding:14px 16px;font-size:12.5px}
+.porter-card h4{font-size:11px;font-weight:700;color:#1565c0;margin-bottom:6px;text-transform:uppercase;letter-spacing:.5px}
+.p-high{border-top:3px solid #e53935}
+.p-med{border-top:3px solid #fb8c00}
+.p-low{border-top:3px solid #43a047}
+.p-rating{font-weight:700;font-size:12px;margin-bottom:6px}
+.p-high .p-rating{color:#e53935}
+.p-med .p-rating{color:#fb8c00}
+.p-low .p-rating{color:#43a047}
+
+/* PESTLE */
+.pestle-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:10px 0}
+.pestle-card{background:#fff;border:1px solid #e3e8f0;border-left:4px solid #1565c0;border-radius:0 8px 8px 0;padding:14px 16px}
+.pestle-card h4{font-size:12px;font-weight:700;color:#1565c0;margin-bottom:8px}
+.pestle-card ul{font-size:12px;padding-left:14px;line-height:1.7;color:#374151}
+
+/* BCG */
+.bcg-grid{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid #e3e8f0;border-radius:10px;overflow:hidden;margin:10px 0}
+.bcg-cell{padding:20px;text-align:center;font-size:13px}
+.bcg-cell h4{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.8px;margin-bottom:6px}
+.bcg-star{background:#e8f5e9;border-right:1px solid #c8e6c9;border-bottom:1px solid #c8e6c9}
+.bcg-star h4{color:#2e7d32}
+.bcg-qm{background:#fff3e0;border-bottom:1px solid #ffe0b2;border:3px solid #ff6f00}
+.bcg-qm h4{color:#e65100}
+.bcg-cow{background:#e3f2fd;border-right:1px solid #bbdefb}
+.bcg-cow h4{color:#1565c0}
+.bcg-dog{background:#fce4ec}
+.bcg-dog h4{color:#880e4f}
+
+/* VALUE CHAIN */
+.vc-wrap{display:flex;align-items:stretch;margin:14px 0;gap:0;overflow-x:auto}
+.vc-step{flex:1;min-width:100px;background:#e3f2fd;border:1px solid #90caf9;padding:10px 8px;text-align:center;font-size:11.5px;font-weight:600;color:#1565c0}
+.vc-step.active{background:#1565c0;color:#fff;border-color:#0d47a1}
+.vc-arrow{width:20px;background:#fff;display:flex;align-items:center;justify-content:center;color:#90a4ae;font-size:14px;flex-shrink:0}
+
+/* ALERT BOXES */
+.alert{border-radius:8px;padding:12px 16px;margin:12px 0;font-size:13px;display:flex;gap:10px;align-items:flex-start}
+.alert-icon{font-size:16px;flex-shrink:0;margin-top:1px}
+.alert.info{background:#e3f2fd;border:1px solid #90caf9;color:#1565c0}
+.alert.warning{background:#fff8e1;border:1px solid #ffe082;color:#7b5800}
+.alert.success{background:#e8f5e9;border:1px solid #a5d6a7;color:#2e7d32}
+.alert.danger{background:#ffebee;border:1px solid #ef9a9a;color:#b71c1c}
+
+/* RECOMMENDATION */
+.rec-box{background:linear-gradient(135deg,#e3f2fd,#e8eaf6);border:2px solid #1565c0;border-radius:10px;padding:24px 28px;margin:14px 0}
+.rec-verdict{font-size:26px;font-weight:800;color:#2e7d32;margin-bottom:8px}
+.rec-box h3{font-size:16px;color:#0d1b2a;margin-bottom:10px}
+
+/* ANSOFF */
+.ansoff-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:10px 0}
+.ansoff-card{border-radius:8px;padding:14px 16px;font-size:12.5px;border:1px solid}
+.ansoff-card h4{font-size:12px;font-weight:700;margin-bottom:6px}
+.a-yes{background:#e8f5e9;border-color:#a5d6a7}
+.a-yes h4{color:#2e7d32}
+.a-no{background:#f5f5f5;border-color:#e0e0e0}
+.a-no h4{color:#616161}
+.a-warn{background:#fff8e1;border-color:#ffe082}
+.a-warn h4{color:#f57f17}
+
+/* REF LIST */
+.ref-list{list-style:none;counter-reset:ref;padding:0}
+.ref-list li{counter-increment:ref;padding:8px 0 8px 36px;position:relative;font-size:12.5px;border-bottom:1px solid #f0f0f0;line-height:1.6}
+.ref-list li::before{content:'['counter(ref)']';position:absolute;left:0;color:#1565c0;font-weight:700;font-size:12px}
+.ref-list a{color:#1565c0;word-break:break-all}
+
+/* STEPS */
+.steps{counter-reset:step}
+.step-item{counter-increment:step;padding:12px 14px 12px 48px;position:relative;border-left:2px solid #e3f2fd;margin-left:18px;margin-bottom:12px;font-size:13px;line-height:1.6}
+.step-item::before{content:counter(step);position:absolute;left:-18px;top:10px;background:#1565c0;color:#fff;width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px}
+
+p{margin-bottom:10px;line-height:1.65;font-size:13.5px;color:#374151}
+ul,ol{padding-left:20px;margin-bottom:10px}
+li{margin-bottom:5px;font-size:13px;line-height:1.6;color:#374151}
+strong{color:#1a1a2e}
+a{color:#1565c0}
+
+/* FOOTER */
+.footer{background:#0d1b2a;color:#546e7a;text-align:center;padding:24px;font-size:12px;margin-top:0}
+.footer span{color:#78909c}
+
+/* PRINT / PDF */
+@media print{
+  #sidebar{display:none}
+  #main{margin-left:0}
+  .hero{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .section-header{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  th{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .swot-cell,.bcg-cell,.porter-card,.pestle-card{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .content{padding:0 24px 40px}
+  .sec-num{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .vc-step.active{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .rec-box{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .kpi{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+
+/* SCROLLBAR */
+#sidebar::-webkit-scrollbar{width:4px}
+#sidebar::-webkit-scrollbar-thumb{background:rgba(255,255,255,0.15);border-radius:2px}
+</style>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════════════════════ SIDEBAR -->
+<nav id="sidebar">
+  <div class="sb-brand">
+    <div class="company">Market Intelligence</div>
+    <div class="division">Specialty Chemicals Division</div>
+  </div>
+  <div class="sb-meta">
+    <div><span>Product:</span> 3-Vinylphenol (m-VP)</div>
+    <div><span>CAS:</span> 620-18-8</div>
+    <div><span>Generated:</span> June 2026</div>
+    <div><span>Purpose:</span> Management Decision</div>
+  </div>
+  <div class="sb-nav">
+    <div class="sb-group-label">Key Insights</div>
+    <a href="#s1"><span class="num">01</span> Product Overview</a>
+    <a href="#s2"><span class="num">02</span> Synthesis &amp; Manufacturing</a>
+
+    <div class="sb-group-label">Applications</div>
+    <a href="#s3"><span class="num">03</span> Industry Applications</a>
+    <a href="#s3a"><span class="num">—</span> Pharma Intermediates</a>
+    <a href="#s3b"><span class="num">—</span> Specialty Polymers</a>
+    <a href="#s3c"><span class="num">—</span> Photoresist / Semicon</a>
+    <a href="#s3d"><span class="num">—</span> Agrochemicals</a>
+
+    <div class="sb-group-label">Market Data</div>
+    <a href="#s4"><span class="num">04</span> Market Analysis</a>
+    <a href="#s5"><span class="num">05</span> Pricing Intelligence</a>
+
+    <div class="sb-group-label">Compliance</div>
+    <a href="#s6"><span class="num">06</span> Regulatory &amp; Licensing</a>
+
+    <div class="sb-group-label">Strategy</div>
+    <a href="#s7"><span class="num">07</span> Target Companies</a>
+    <a href="#s8"><span class="num">08</span> Strategic Frameworks</a>
+    <a href="#s9"><span class="num">09</span> Recommendation</a>
+    <a href="#s10"><span class="num">10</span> References</a>
+  </div>
+  <div class="sb-download">
+    <button onclick="window.print()">⬇ Download PDF</button>
+  </div>
+</nav>
+
+<!-- ═══════════════════════════════════════════════════════════ MAIN -->
+<div id="main">
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-tag">Market Intelligence Report · June 2026</div>
+  <h1>3-VINYLPHENOL <span>(m-VP)</span></h1>
+  <div class="hero-sub">A comprehensive strategic intelligence report covering product properties, synthesis routes, global &amp; India market analysis, pricing, regulatory compliance, and business feasibility — prepared for senior management decision-making.</div>
+  <div class="hero-badges">
+    <span class="hbadge">CAS 620-18-8</span>
+    <span class="hbadge">C₈H₈O · MW 120.15 g/mol</span>
+    <span class="hbadge">3-Ethenylphenol · m-Hydroxystyrene</span>
+    <span class="hbadge">Pharmaceutical Intermediate</span>
+    <span class="hbadge">Specialty Polymer Monomer</span>
+    <span class="hbadge">Photoresist Precursor</span>
+  </div>
+  <div class="kpi-grid">
+    <div class="kpi"><div class="kv green">NICHE</div><div class="kl">Market Status<br>High-value specialty</div></div>
+    <div class="kpi"><div class="kv blue">~USD 5M</div><div class="kl">Est. 3-VP Global Market<br>(m-isomer; niche)</div></div>
+    <div class="kpi"><div class="kv amber">USD 281M→481M</div><div class="kl">Poly(VP) Market by 2031<br>CAGR 8.0%</div></div>
+    <div class="kpi"><div class="kv blue">USD 4.7B</div><div class="kl">Photoresist Chemicals<br>Global Market by 2029</div></div>
+    <div class="kpi"><div class="kv red">~80–85%</div><div class="kl">China Supply Share<br>Key risk factor</div></div>
+    <div class="kpi"><div class="kv green">0%</div><div class="kl">India Domestic Production<br>First-mover opportunity</div></div>
+  </div>
+</div>
+
+<!-- ═══ CONTENT ═══ -->
+<div class="content">
+
+<!-- ─── SECTION 1 ─── -->
+<div class="section" id="s1">
+  <div class="sec-header">
+    <div class="sec-num">01</div>
+    <div class="sec-title">Product Overview &amp; <span>Identity</span></div>
+  </div>
+
+  <div class="card">
+    <h3>Chemical Identity</h3>
+    <div class="prop-grid">
+      <div class="prop-card"><div class="pl">IUPAC Name</div><div class="pv">3-Ethenylphenol</div></div>
+      <div class="prop-card"><div class="pl">CAS Number</div><div class="pv">620-18-8</div></div>
+      <div class="prop-card"><div class="pl">Molecular Formula</div><div class="pv">C₈H₈O</div></div>
+      <div class="prop-card"><div class="pl">Molecular Weight</div><div class="pv">120.15 g/mol</div></div>
+      <div class="prop-card"><div class="pl">PubChem CID</div><div class="pv">3013921</div></div>
+      <div class="prop-card"><div class="pl">InChI Key</div><div class="pv" style="font-size:11px">YNGIFMKMDRDNBQ-UHFFFAOYSA-N</div></div>
+      <div class="prop-card"><div class="pl">SMILES</div><div class="pv" style="font-size:11px">C=CC1=CC(=CC=C1)O</div></div>
+      <div class="prop-card"><div class="pl">EC Number</div><div class="pv">Listed on ECHA</div></div>
+    </div>
+    <p><strong>Synonyms:</strong> m-Vinylphenol · 3-Hydroxystyrene · m-Hydroxystyrene · m-Ethenylphenol · Phenol 3-ethenyl-</p>
+    <p style="margin-top:8px">3-Vinylphenol is an aromatic phenolic compound with a reactive vinyl group at the <em>meta</em>-position. Its dual functional groups — phenolic –OH and vinyl (CH=CH₂) — make it a highly versatile building block in pharmaceutical synthesis and specialty polymer chemistry. It is also an oxidative metabolite of styrene, relevant in environmental and occupational health monitoring.</p>
+    <p style="font-size:12px;color:#78909c">Source: <a href="https://pubchem.ncbi.nlm.nih.gov/compound/3-Vinylphenol" target="_blank">PubChem CID 3013921</a> | <a href="https://www.chemicalbook.com/ChemicalProductProperty_EN_CB61480739.htm" target="_blank">ChemicalBook (CAS 620-18-8)</a></p>
+  </div>
+
+  <div class="card">
+    <h3>Physical &amp; Chemical Properties</h3>
+    <div class="tbl-wrap">
+    <table>
+      <tr><th>Property</th><th>Value</th><th>Source</th></tr>
+      <tr><td>Appearance</td><td>Colorless to light yellow clear liquid</td><td><a href="https://www.tcichemicals.com/IN/en/p/V0187" target="_blank">TCI Chemicals India (V0187)</a></td></tr>
+      <tr><td>Physical State at RT</td><td>Liquid (mp ~1°C)</td><td><a href="https://www.guidechem.com/amp/encyclopedia/3-vinylphenol-dic489797.html" target="_blank">GuideChem</a></td></tr>
+      <tr><td>Melting Point</td><td>~1°C</td><td><a href="https://www.guidechem.com/amp/encyclopedia/3-vinylphenol-dic489797.html" target="_blank">GuideChem</a></td></tr>
+      <tr><td>Boiling Point</td><td>105°C at 5 mmHg; ~184°C at atm. pressure (estimated)</td><td><a href="https://www.benchchem.com/product/b127234" target="_blank">BenchChem (Dec 2025)</a></td></tr>
+      <tr><td>Density</td><td>~1.046 g/cm³</td><td><a href="https://www.guidechem.com/amp/encyclopedia/3-vinylphenol-dic489797.html" target="_blank">GuideChem</a></td></tr>
+      <tr><td>Flash Point</td><td>~103.5°C (predicted)</td><td><a href="https://www.guidechem.com/amp/encyclopedia/3-vinylphenol-dic489797.html" target="_blank">GuideChem</a></td></tr>
+      <tr><td>Refractive Index</td><td>1.602 (predicted)</td><td><a href="https://www.guidechem.com/amp/encyclopedia/3-vinylphenol-dic489797.html" target="_blank">GuideChem</a></td></tr>
+      <tr><td>Vapour Pressure</td><td>~0.0 ±0.5 mmHg at 25°C (predicted)</td><td><a href="https://www.guidechem.com/amp/encyclopedia/3-vinylphenol-dic489797.html" target="_blank">GuideChem</a></td></tr>
+      <tr><td>Stability</td><td>Air &amp; heat sensitive; highly prone to polymerization. Must be stored sealed at –20°C under inert gas. Sold stabilized with TBC (tert-butyl catechol).</td><td><a href="https://www.benchchem.com/product/b127234" target="_blank">BenchChem</a></td></tr>
+      <tr><td>Solubility</td><td>Soluble in ethanol, DCM, 2-MeTHF; limited aqueous solubility</td><td>Chemical class behavior</td></tr>
+    </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Product Grades &amp; HS Codes</h3>
+    <div class="tbl-wrap">
+    <table>
+      <tr><th>Grade</th><th>Purity</th><th>Primary Use</th><th>Stabilizer</th></tr>
+      <tr><td>Research Grade</td><td>≥98.0% (GC)</td><td>Pharmaceutical R&amp;D, CRO, reference standards</td><td>TBC (tert-butyl catechol)</td></tr>
+      <tr><td>Technical Grade</td><td>95–97%</td><td>Polymer synthesis, industrial intermediates</td><td>TBC or similar inhibitor</td></tr>
+    </table>
+    </div>
+    <div class="tbl-wrap" style="margin-top:12px">
+    <table>
+      <tr><th>Region</th><th>HS Code</th><th>Description</th></tr>
+      <tr class="india-row"><td><strong>🇮🇳 India (ITC-HS)</strong></td><td><strong>2907 19 90</strong></td><td>Other monophenols — not elsewhere classified</td></tr>
+      <tr><td>International (WCO)</td><td>2907.19</td><td>Monophenols — others</td></tr>
+    </table>
+    </div>
+    <div class="alert warning" style="margin-top:10px"><span class="alert-icon">⚠</span><span>HS code classification should be verified with a licensed customs agent before import/export. Confirm with DGFT (India) or the relevant Customs Authority.</span></div>
+    <p style="font-size:12px;color:#78909c;margin-top:8px">Source: <a href="https://www.tcichemicals.com/IN/en/p/V0187" target="_blank">TCI Chemicals India</a> | <a href="https://www.chemicalbook.com/ChemicalProductProperty_EN_CB61480739.htm" target="_blank">ChemicalBook</a></p>
+  </div>
+</div>
+
+<!-- ─── SECTION 2 ─── -->
+<div class="section" id="s2">
+  <div class="sec-header">
+    <div class="sec-num">02</div>
+    <div class="sec-title">Synthesis &amp; <span>Manufacturing</span></div>
+  </div>
+
+  <div class="card">
+    <h3>Key Synthesis Routes</h3>
+    <div class="tbl-wrap">
+    <table>
+      <tr><th>#</th><th>Route</th><th>Starting Materials</th><th>Key Conditions</th><th>Yield</th><th>Reference</th></tr>
+      <tr>
+        <td><strong>1</strong></td>
+        <td><strong>Cardanol Ethenolysis</strong><br><span class="tag t-green">Bio-based · Preferred Industrial Route</span></td>
+        <td>Cardanol (from CNSL — Cashew Nut Shell Liquid); Ethylene</td>
+        <td><strong>Step 1:</strong> Ethenolysis with Hoveyda-Grubbs (HG1/HG2) catalyst → 3-(non-8-enyl)phenol (96% yield).<br><strong>Step 2:</strong> Isomerizing ethenolysis with Pd-based catalyst [Pd₂(dba)₃]/DTBPMB/MSA in 2-methyltetrahydrofuran</td>
+        <td><strong>65–78%</strong></td>
+        <td><a href="https://www.benchchem.com/product/b127234" target="_blank">BenchChem (Dec 2025)</a></td>
+      </tr>
+      <tr>
+        <td><strong>2</strong></td>
+        <td><strong>Decarboxylation of p-Coumaric Acid</strong><br><span class="tag t-teal">Bio-based · Enzymatic</span></td>
+        <td>p-Coumaric acid (trans-4-hydroxycinnamic acid); Lactobacteria</td>
+        <td>Enzymatic/microbial decarboxylation; mild conditions; green chemistry route</td>
+        <td>Moderate</td>
+        <td><a href="https://onlinelibrary.wiley.com/doi/full/10.1002/pola.29453" target="_blank">Takeshima et al., J. Polymer Sci., 2020</a></td>
+      </tr>
+      <tr>
+        <td><strong>3</strong></td>
+        <td><strong>Dehydrogenation of 3-Ethylphenol</strong><br><span class="tag t-amber">Petrochemical Route</span></td>
+        <td>3-Ethylphenol; Iron oxide catalyst at 500°C</td>
+        <td>High-temperature catalytic dehydrogenation (analogous to p-isomer process)</td>
+        <td>Variable</td>
+        <td><a href="https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5959051" target="_blank">US Patent 5959051</a></td>
+      </tr>
+      <tr>
+        <td><strong>4</strong></td>
+        <td><strong>From Phenol via Acetoxyphenyl Methyl Carbinol</strong><br><span class="tag t-gray">Multi-step Synthetic</span></td>
+        <td>Phenol derivatives</td>
+        <td>Multi-step route through acetoxyphenyl methyl carbinol intermediate</td>
+        <td>Low–moderate</td>
+        <td><a href="https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5959051" target="_blank">US Patent 5959051</a></td>
+      </tr>
+    </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Key Raw Materials</h3>
+    <div class="tbl-wrap">
+    <table>
+      <tr><th>Raw Material</th><th>Source / Origin</th><th>India Availability</th><th>Relevance</th></tr>
+      <tr class="india-row"><td><strong>Cardanol (CNSL-derived)</strong></td><td>Cashew Nut Shell Liquid — India is one of the world's largest producers</td><td><span class="tag t-green">Widely Available</span></td><td>Starting material for Route 1 (preferred green route) — India's strategic advantage</td></tr>
+      <tr><td>3-Ethylphenol</td><td>Petrochemical — ethylbenzene derived</td><td><span class="tag t-amber">Importable (China)</span></td><td>Starting material for Route 3</td></tr>
+      <tr><td>p-Coumaric Acid</td><td>Bio-based (plant-derived or synthetic)</td><td><span class="tag t-amber">Limited; imported</span></td><td>Starting material for Route 2</td></tr>
+      <tr><td>Palladium Catalysts [Pd₂(dba)₃]</td><td>Specialty catalyst</td><td><span class="tag t-red">Imported; specialty</span></td><td>Required for Route 1 Step 2</td></tr>
+      <tr><td>Hoveyda-Grubbs Catalyst (HG1/HG2)</td><td>Specialty organometallic</td><td><span class="tag t-red">Imported; research-scale</span></td><td>Required for Route 1 Step 1</td></tr>
+      <tr><td>2-Methyltetrahydrofuran (2-MeTHF)</td><td>Green solvent</td><td><span class="tag t-amber">Importable</span></td><td>Preferred green solvent for Route 1</td></tr>
+    </table>
+    </div>
+    <p style="font-size:12px;color:#78909c;margin-top:8px">Source: <a href="https://www.benchchem.com/product/b127234" target="_blank">BenchChem Technical Guide</a> | <a href="https://onlinelibrary.wiley.com/doi/full/10.1002/pola.29453" target="_blank">Takeshima et al. (2020)</a></p>
+  </div>
+
+  <div class="card">
+    <h3>Manufacturing Complexity Assessment</h3>
+    <div class="prop-grid">
+      <div class="prop-card"><div class="pl">Complexity Rating</div><div class="pv" style="color:#fb8c00">MEDIUM–HIGH</div></div>
+      <div class="prop-card"><div class="pl">Key Challenge</div><div class="pv">Polymerization tendency — requires TBC inhibitor throughout handling &amp; storage</div></div>
+      <div class="prop-card"><div class="pl">Temperature Sensitivity</div><div class="pv">Requires –20°C storage; cold-chain logistics essential</div></div>
+      <div class="prop-card"><div class="pl">Catalyst Dependency</div><div class="pv">Pd &amp; Ru-based catalysts (expensive) OR enzymatic route (milder)</div></div>
+    </div>
+    <div class="alert success"><span class="alert-icon">🇮🇳</span><strong>India-specific advantage:</strong> India is a leading cashew nut producer making cardanol (CNSL) widely available. The bio-based Route 1 is particularly strategic for Indian manufacturing — both from cost and sustainability standpoints (aligns with green chemistry trends and ESG mandates).</div>
+  </div>
+</div>
+
+<!-- ─── SECTION 3 ─── -->
+<div class="section" id="s3">
+  <div class="sec-header">
+    <div class="sec-num">03</div>
+    <div class="sec-title">Industry Applications, End-Products &amp; <span>Application Market Sizes</span></div>
+  </div>
+  <p>3-Vinylphenol sits at the intersection of pharmaceutical chemistry, specialty polymer science, and advanced electronics materials. Its dual functionality (vinyl + phenolic –OH) enables it to serve as both a reactive monomer and a synthetic building block across five distinct application clusters.</p>
+
+  <!-- 3.1 PHARMA -->
+  <div class="card" id="s3a">
+    <h3>3.1 — Pharmaceutical Intermediates (Highest-Value Application)</h3>
+    <p>This is the highest-value application of 3-Vinylphenol. It serves as the key m-hydroxyphenyl framework for synthesizing several sympathomimetic and anti-inflammatory drugs.</p>
+    <div class="tbl-wrap">
+    <table>
+      <tr><th>Drug / API</th><th>Brand Name(s)</th><th>Therapeutic Use</th><th>Role of 3-VP</th></tr>
+      <tr><td><strong>Norfenefrine</strong></td><td>Novadral</td><td>Treatment of hypotension (low blood pressure)</td><td>Direct synthetic intermediate providing the m-hydroxyphenethylamine skeleton</td></tr>
+      <tr><td><strong>Phenylephrine (rac)</strong></td><td>Neo-Synephrine, Sudafed PE</td><td>Nasal decongestant, vasopressor</td><td>3-VP provides the meta-hydroxyphenyl core</td></tr>
+      <tr><td><strong>Etilefrine</strong></td><td>Effortil</td><td>Orthostatic hypotension, nasal decongestant</td><td>Synthetic precursor via aminomethylation of the vinyl side chain</td></tr>
+      <tr><td><strong>Fenoprofen</strong></td><td>Nalfon</td><td>NSAID — rheumatoid arthritis, osteoarthritis, pain</td><td>Branch-selective methoxycarbonylation of 3-VP produces this NSAID</td></tr>
+    </table>
+    </div>
+    <p style="font-size:12px;color:#78909c;margin-top:8px">Source: <a href="https://www.benchchem.com/product/b127234" target="_blank">BenchChem Technical Guide (Dec 2025)</a> | <a href="https://en.wikipedia.org/wiki/Norfenefrine" target="_blank">Wikipedia: Norfenefrine</a> | <a href="https://en.wikipedia.org/wiki/Etilefrine" target="_blank">Etilefrine</a> | <a href="https://en.wikipedia.org/wiki/Fenoprofen" target="_blank">Fenoprofen</a></p>
+
+    <h3 style="margin-top:18px">Application Market Size — Pharma APIs (m-hydroxyphenyl sympathomimetics)</h3>
+    <div class="tbl-wrap">
+    <table>
+      <tr><th>Market Segment</th><th>Global Market Size (2024–25)</th><th>CAGR</th><th>Major Manufacturers</th><th>Source</th></tr>
+      <tr><td>Phenylephrine API global market</td><td>~USD 500–600M (estimated from OTC decongestant market)</td><td>~4–5%</td><td>Cambrex (US); Divi's Laboratories (India); Zhejiang Huahai Pharmaceutical (China); IPCA Laboratories (India)</td><td>Proxy estimation; specific data paywalled</td></tr>
+      <tr><td>Etilefrine API global market</td><td>~USD 50–80M (niche; primarily Europe &amp; LatAm)</td><td>~2–3%</td><td>Boehringer Ingelheim (Germany); UCB (Belgium); Morepen Laboratories (India)</td><td>Estimated from sympathomimetic drug segment data</td></tr>
+      <tr><td>Fenoprofen API global market</td><td>~USD 30–50M (declining segment in NSAID space)</td><td>~1–2% (flat/declining)</td><td>Pfizer (US); Mylan; Sun Pharma (India)</td><td>Estimated; generic NSAID market proxy</td></tr>
+    </table>
+    </div>
+  </div>
+
+  <!-- 3.2 POLYMERS -->
+  <div class="card" id="s3b">
+    <h3>3.2 — Specialty Polymers — Poly(3-Vinylphenol) &amp; Copolymers</h3>
+    <p>3-VP polymerizes via its vinyl group to form poly(m-vinylphenol) or participates in free-radical copolymerization with styrene, acrylics, and other vinyl compounds. The dense phenolic –OH groups enable hydrogen bonding, polar interactions, and crosslinking capability.</p>
+    <div class="tbl-wrap">
+    <table>
+      <tr><th>End-Product / Polymer Application</th><th>Specific Use</th><th>Key Companies</th></tr>
+      <tr><td>Thermosetting phenolic resins (m-VP based)</td><td>High-performance coatings, adhesives, laminates; circuit board substrates</td><td>Hexion (US), Sumitomo Bakelite (Japan), Aditya Birla Chemicals (India)</td></tr>
+      <tr><td>Ion exchange resins</td><td>Water treatment, separation processes, pharmaceutical purification</td><td>DowDuPont/Dow (US), Lanxess (Germany), Ion Exchange India Ltd.</td></tr>
+      <tr><td>Copolymers with styrene/acrylates</td><td>Functional coatings with enhanced adhesion and chemical resistance</td><td>BASF (Germany), Ashland (US), Pidilite Industries (India)</td></tr>
+      <tr><td>Wood adhesives (water-resistant)</td><td>Substitute for formaldehyde-based resins; low-VOC adhesives</td><td>Bostik, Sika AG (Switzerland)</td></tr>
+      <tr><td>Dielectric polymer films</td><td>Energy storage capacitors, organic thin-film transistors (OTFT)</td><td>Shin-Etsu Chemical (Japan), TDK Corp (Japan)</td></tr>
+    </table>
+    </div>
+
+    <h3 style="margin-top:18px">Application Market Size — Vinylphenol Polymers</h3>
+    <div class="tbl-wrap">
+    <table>
+      <tr><th>Market Segment</th><th>Global Market Size</th><th>CAGR</th><th>Major Manufacturers</th><th>Source</th></tr>
+      <tr><td>Poly(4-Vinylphenol) — proxy for poly(vinylphenol) class</td><td>USD 281M (2024) → USD 481M by 2031</td><td>8.0%</td><td>Shin-Etsu Chemical (Japan), Nippon Soda (Japan), Maruzen Petrochemical (Japan), DuPont (US)</td><td><a href="https://www.openpr.com/news/4346768/poly-4-vinylphenol-market-expands-with-rising-photoresist" target="_blank">QYResearch via OpenPR, Jan 2026</a></td></tr>
+      <tr><td>Ion exchange resins global market</td><td>~USD 2.8B (2024) → USD 4.2B by 2032</td><td>~5.1%</td><td>Dow Chemical (US), Lanxess (Germany), Mitsubishi Chemical (Japan), Ion Exchange India Ltd.</td><td>General market research</td></tr>
+      <tr><td>Phenolic resins global market</td><td>~USD 15.5B (2024) → USD 20B+ by 2032</td><td>~3.8%</td><td>Hexion (US), Sumitomo Bakelite (Japan), SI Group (US), Mitsui Chemicals (Japan), Aditya Birla Chemicals (India)</td><td>General market data</td></tr>
+    </table>
+    </div>
+  </div>
+
+  <!-- 3.3 PHOTORESIST -->
+  <div class="card" id="s3c">
+    <h3>3.3 — Semiconductor &amp; Electronics — Photoresist Precursor / Monomer</h3>
+    <p>Poly(vinylphenol) produced from vinylphenol monomers (including the m-isomer) is extensively used as base resin in photoresist formulations for semiconductor lithography — critical for i-line and DUV photolithographic processes.</p>
+    <div class="tbl-wrap">
+    <table>
+      <tr><th>Specific End-Product / Process</th><th>Details</th><th>Key Companies</th></tr>
+      <tr><td>i-Line (365 nm) negative photoresists</td><td>Poly(vinylphenol) sensitized with aromatic azides (3,3′-diazidodiphenylsulfone, azidochalcones); resolves 0.6 μm line patterns</td><td>Tokyo Ohka Kogyo, Shin-Etsu, AZ Electronic Materials</td></tr>
+      <tr><td>Deep UV (DUV) photoresists</td><td>Chemically amplified resists using poly(hydroxystyrene) as matrix resin for ArF/KrF lithography</td><td>JSR Corporation (Japan), Sumitomo Chemical (Japan), DuPont</td></tr>
+      <tr><td>Dielectric layer in OTFT/TFT-LCD</td><td>Poly(vinylphenol) used as gate dielectric for organic thin-film transistors in flexible displays</td><td>Samsung Display, LG Chem, Rohm &amp; Haas</td></tr>
+      <tr><td>Conductive polymer dopant</td><td>Used to dope PEDOT:PSS and related systems in organic electronics</td><td>Heraeus (Germany), Agfa (Belgium)</td></tr>
+    </table>
+    </div>
+    <p style="font-size:12px;color:#78909c;margin-top:8px">Source: <a href="https://www.nature.com/articles/pj19879" target="_blank">Polymer Journal — Poly(VP) Photoresists</a> | <a href="https://www.openpr.com/news/4346768/poly-4-vinylphenol-market-expands-with-rising-photoresist" target="_blank">QYResearch, Jan 2026</a></p>
+
+    <h3 style="margin-top:18px">Application Market Size — Photoresist Chemicals</h3>
+    <div class="tbl-wrap">
+    <table>
+      <tr><th>Market Segment</th><th>Global Market Size</th><th>CAGR</th><th>Major Manufacturers</th><th>Source</th></tr>
+      <tr><td>Global photoresist chemicals market</td><td>USD 3,447M (2022) → USD 4,740M by 2029</td><td>4.6%</td><td>Tokyo Ohka Kogyo (Japan), Eternal Materials (Taiwan), Shin-Etsu (Japan), JSR Corp (Japan), DowDuPont (US)</td><td><a href="https://reports.valuates.com/market-reports/QYRE-Auto-17M16105/global-and-india-photoresist-chemicals" target="_blank">Valuates Reports</a></td></tr>
+      <tr><td>Poly(VP) — photoresist segment avg price</td><td>~660 tons/year globally; avg price ~USD 426/kg (2024)</td><td>8.0%</td><td>Shin-Etsu, Nippon Soda, Maruzen Petrochemical, DuPont</td><td><a href="https://www.openpr.com/news/4346768/poly-4-vinylphenol-market-expands-with-rising-photoresist" target="_blank">QYResearch, Jan 2026</a></td></tr>
+      <tr><td>Photoresist share of vinylphenol demand</td><td>~72% of vinylphenol usage is in photoresist applications</td><td>—</td><td>—</td><td><a href="https://www.24chemicalresearch.com/reports/205711/global-vinylphenol-forecast-market" target="_blank">24ChemicalResearch</a></td></tr>
+    </table>
+    </div>
+  </div>
+
+  <!-- 3.4 AGROCHEMICAL -->
+  <div class="card" id="s3d">
+    <h3>3.4 — Agrochemical Intermediates</h3>
+    <p>Chloro-substituted derivatives of 3-Vinylphenol (particularly 3-chloro-2-vinylphenol) serve as key precursors to fungicidal and pesticidal active compounds.</p>
+    <div class="tbl-wrap">
+    <table>
+      <tr><th>Application</th><th>Specific Use</th><th>Key Companies</th></tr>
+      <tr><td>Fungicide intermediates</td><td>3-Chloro-2-vinylphenyl methanesulfonate — key precursor to fungicidal active ingredients (ref: WO 2011/076699)</td><td>Bayer CropScience, BASF SE, Syngenta</td></tr>
+      <tr><td>Herbicide intermediates</td><td>Vinyl phenol sulfonates used as building blocks for novel herbicide programs</td><td>Corteva Agriscience (US), FMC Corporation (US)</td></tr>
+    </table>
+    </div>
+    <p style="font-size:12px;color:#78909c;margin-top:8px">Source: <a href="https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10618872" target="_blank">US Patent 10618872</a> | <a href="https://www.openpr.com/news/4259800/4-vinylphenol-market-grow-at-a-cagr-of-16-6-innovations" target="_blank">QY Research, Nov 2025</a></p>
+
+    <h3 style="margin-top:18px">Application Market Size — Agrochemicals</h3>
+    <div class="tbl-wrap">
+    <table>
+      <tr><th>Market Segment</th><th>Global Market Size</th><th>CAGR</th><th>Major Manufacturers</th><th>Source</th></tr>
+      <tr><td>Global agrochemical market (overall)</td><td>~USD 270B (2024)</td><td>~4–5%</td><td>BASF, Bayer, Syngenta, Corteva, UPL (India), PI Industries (India)</td><td>General industry data</td></tr>
+      <tr><td>Fungicide active ingredients (global)</td><td>~USD 18–20B (2024)</td><td>~5–6%</td><td>Bayer CropScience, BASF, Syngenta, PI Industries, Dhanuka Agritech</td><td>General agrochemical estimates</td></tr>
+    </table>
+    </div>
+    <div class="alert warning"><span class="alert-icon">⚠</span>3-VP's role in agrochemicals is via its chloro-derivative (3-chloro-2-vinylphenol), not directly. Market contribution is indirect and niche.</div>
+  </div>
+
+  <!-- 3.5 RESEARCH -->
+  <div class="card">
+    <h3>3.5 — Research, Reference Standards &amp; Metabolite Studies</h3>
+    <p>3-Vinylphenol is an oxidative metabolite of Styrene — relevant in toxicological and occupational health monitoring. Used widely as a reference standard in environmental testing.</p>
+    <div class="tbl-wrap">
+    <table>
+      <tr><th>Application</th><th>Specific Use</th><th>Key Buyers</th></tr>
+      <tr><td>Environmental reference standard</td><td>Styrene metabolite monitoring in occupational exposure assessments; air quality testing</td><td>LGC Standards (UK), Cerilliant, Sigma-Aldrich</td></tr>
+      <tr><td>Mutagenesis research</td><td>Studies on styrene biotransformation pathways and genotoxicity</td><td>Universities, toxicology labs, CROs</td></tr>
+      <tr><td>Antioxidant / antimicrobial research</td><td>Exhibits antioxidant, antibacterial (S. aureus, E. coli), and anti-inflammatory properties in vitro</td><td>Pharma R&amp;D labs, biotech companies</td></tr>
+    </table>
+    </div>
+    <p style="font-size:12px;color:#78909c;margin-top:8px">Source: <a href="https://www.scbt.com/p/3-vinylphenol-620-18-8" target="_blank">Santa Cruz Biotechnology</a> | <a href="https://www.lgcstandards.com/US/en/p/TRC-V453305" target="_blank">LGC Standards</a> | <a href="https://www.benchchem.com/product/b127234" target="_blank">BenchChem</a></p>
+  </div>
+</div>
+
+<!-- ─── SECTION 4 ─── -->
+<div class="section" id="s4">
+  <div class="sec-header">
+    <div class="sec-num">04</div>
+    <div class="sec-title">Market <span>Analysis</span></div>
+  </div>
+
+  <div class="alert warning"><span class="alert-icon">⚠</span><strong>Data Note:</strong> Dedicated trade data for 3-Vinylphenol (m-isomer, CAS 620-18-8) is very limited in the public domain — it is a niche specialty chemical traded in research/kg quantities. Market size figures below refer to the broader vinylphenol class (p-isomer dominates). Numbers for 3-VP specifically are triangulated estimates, clearly flagged.</div>
+
+  <div class="card">
+    <h3>4A — Global Market</h3>
+    <div class="tbl-wrap">
+    <table>
+      <tr><th>Metric</th><th>Value</th><th>Source</th></tr>
+      <tr><td>Global 4-VP (p-isomer) market size (2024)</td><td>USD 5.4–150M (wide range; USD 6.5M most conservative for pure product)</td><td><a href="https://www.24chemicalresearch.com/reports/205711/global-vinylphenol-forecast-market" target="_blank">24ChemicalResearch</a> | <a href="https://www.openpr.com/news/4259800/4-vinylphenol-market-grow-at-a-cagr-of-16-6-innovations" target="_blank">QYResearch, Nov 2025</a></td></tr>
+      <tr><td>Forecast (p-VP, 2031–2033)</td><td>USD 18.7M (QYResearch) to USD 200M (VMR) — reflects different scope definitions</td><td><a href="https://www.verifiedmarketreports.com/product/4-vinylphenol-market/" target="_blank">Verified Market Reports</a></td></tr>
+      <tr><td>CAGR (p-VP class)</td><td>4.8% to 16.6% depending on segment; semiconductor-linked segment higher</td><td>Multiple market reports</td></tr>
+      <tr><td><strong>3-VP (m-isomer) global market estimate</strong></td><td><em>Est. &lt; USD 5M (specialty/research niche)</em>; significant growth potential as pharma intermediate</td><td>Estimated — no dedicated public market report found</td></tr>
+      <tr><td>Key growth drivers</td><td>Rising semiconductor manufacturing (photoresist demand); pharma API expansion; green chemistry (bio-based cardanol routes)</td><td>QYResearch, Jan 2026</td></tr>
+      <tr><td>Photoresist application share</td><td>~72% of total vinylphenol demand</td><td><a href="https://www.24chemicalresearch.com/reports/205711/global-vinylphenol-forecast-market" target="_blank">24ChemicalResearch</a></td></tr>
+    </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>4B — India Market</h3>
+    <div class="tbl-wrap">
+    <table>
+      <tr><th>Metric</th><th>Assessment</th><th>Source</th></tr>
+      <tr class="india-row"><td><strong>India domestic production of 3-VP</strong></td><td>Negligible to nil — not manufactured commercially in India; essentially <strong>100% import-dependent</strong></td><td>ChemicalBook supplier list (56 global; ~52 China, ~3 USA, 1 Canada; 0 India)</td></tr>
+      <tr class="india-row"><td><strong>India as cardanol supplier</strong></td><td>India is a major cashew nut producer → high cardanol (CNSL) availability → <strong>strategic manufacturing opportunity</strong></td><td>General agricultural data</td></tr>
+      <tr class="india-row"><td><strong>India pharma demand</strong></td><td>Growing — phenylephrine, etilefrine APIs consumed by domestic pharma; 3-VP as upstream intermediate has clear demand pull</td><td>India pharma market data</td></tr>
+      <tr class="india-row"><td><strong>India photoresist market</strong></td><td>Currently nascent but growing — India Semiconductor Mission (Tata Electronics fab, Micron) will drive photoresist demand post-2025</td><td><a href="https://reports.valuates.com/market-reports/QYRE-Auto-17M16105/global-and-india-photoresist-chemicals" target="_blank">Valuates Reports</a></td></tr>
+      <tr class="india-row"><td><strong>Key consuming clusters</strong></td><td><strong>Pharma:</strong> Hyderabad (Pharmacity), Ahmedabad, Mumbai<br><strong>Electronics/Materials:</strong> Bengaluru, Pune<br><strong>Agrochemicals:</strong> Ankleshwar (Gujarat)</td><td>General industry geography</td></tr>
+    </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>4C — Major Manufacturing Countries &amp; Supply Landscape</h3>
+    <div class="tbl-wrap">
+    <table>
+      <tr><th>Country</th><th>Role</th><th>Est. Share</th><th>Notes</th></tr>
+      <tr><td>🇨🇳 <strong>China</strong></td><td>Dominant manufacturer &amp; exporter</td><td><span class="tag t-red">~80–85%</span></td><td>52 of 56 listed global suppliers are Chinese (ChemicalBook, 2025)</td></tr>
+      <tr><td>🇺🇸 USA</td><td>Minor producer; major R&amp;D / pharma consumer</td><td><span class="tag t-gray">~5–8%</span></td><td>Santa Cruz Biotechnology, Sigma-Aldrich (sourcing)</td></tr>
+      <tr><td>🇯🇵 Japan</td><td>High-quality specialty grade</td><td><span class="tag t-gray">~3–5%</span></td><td>TCI Chemicals — research grade; Shin-Etsu, Maruzen (downstream polymers)</td></tr>
+      <tr><td>🇬🇧 UK / Europe</td><td>Reference standards, analytical grade</td><td><span class="tag t-gray">~3–5%</span></td><td>LGC Standards (UK), Robinson Brothers (UK)</td></tr>
+      <tr class="india-row"><td>🇮🇳 India</td><td>No known commercial production — import-dependent</td><td><span class="tag t-green">~0% → Opportunity</span></td><td>Pharmaffiliates listed as buyer/distributor, not manufacturer</td></tr>
+    </table>
+    </div>
+    <p style="font-size:12px;color:#78909c;margin-top:8px">Source: <a href="https://www.chemicalbook.com/ChemicalProductProperty_EN_CB61480739.htm" target="_blank">ChemicalBook — Global Supplier Count (Aug 2025)</a></p>
+  </div>
+
+  <div class="card">
+    <h3>4D — Major Global Manufacturers &amp; Suppliers</h3>
+    <div class="tbl-wrap">
+    <table>
+      <tr><th>Company</th><th>Country</th><th>Role</th><th>Website</th></tr>
+      <tr><td>Cangzhou Enke Pharma-Tech Co., Ltd.</td><td>China</td><td>Manufacturer / API intermediate supplier</td><td>guidechem.com listed</td></tr>
+      <tr><td>TCI Chemicals (India) Pvt. Ltd.</td><td>Japan / India</td><td>Research grade supplier in India (Product V0187)</td><td><a href="https://www.tcichemicals.com/IN/en/p/V0187" target="_blank">tcichemicals.com</a></td></tr>
+      <tr><td>Santa Cruz Biotechnology</td><td>USA</td><td>Research / analytical grade</td><td><a href="https://www.scbt.com/p/3-vinylphenol-620-18-8" target="_blank">scbt.com</a></td></tr>
+      <tr><td>LGC Standards (TRC)</td><td>UK</td><td>Certified reference standard</td><td><a href="https://www.lgcstandards.com/US/en/p/TRC-V453305" target="_blank">lgcstandards.com</a></td></tr>
+      <tr class="india-row"><td>Pharmaffiliates Analytics &amp; Synthetics</td><td>India</td><td>CRO / analytical supplier — research grade (importer/distributor)</td><td><a href="https://www.pharmaffiliates.com/en/620-18-8-3-vinylphenol-papst015670.html" target="_blank">pharmaffiliates.com</a></td></tr>
+      <tr><td>BenchChem</td><td>USA (China-sourced)</td><td>Research chemical supplier</td><td><a href="https://www.benchchem.com/product/b127234" target="_blank">benchchem.com</a></td></tr>
+      <tr><td>Alfa Chemistry</td><td>USA (global sourcing)</td><td>Research chemical catalog</td><td><a href="https://carboxyl.alfa-chemistry.com/product/3-vinylphenol-cas-620-18-8-381673.html" target="_blank">alfa-chemistry.com</a></td></tr>
+      <tr><td>Finetech Industry Ltd.</td><td>China</td><td>Custom synthesis; RFQ basis</td><td><a href="https://www.finetechnology-ind.com/product/detail/620-18-8" target="_blank">finetechnology-ind.com</a></td></tr>
+      <tr class="india-row"><td>Shilpa Pharma (4-VP capability; comparable)</td><td>India</td><td>Pharma manufacturer of vinylphenol isomers</td><td><a href="https://shilpapharma.com/product/4-vinylphenol/" target="_blank">shilpapharma.com</a></td></tr>
+    </table>
+    </div>
+  </div>
+</div>
+
+<!-- ─── SECTION 5 ─── -->
+<div class="section" id="s5">
+  <div class="sec-header">
+    <div class="sec-num">05</div>
+    <div class="sec-title">Pricing <span>Intelligence</span></div>
+  </div>
+
+  <div class="alert warning"><span class="alert-icon">⚠</span><strong>Price Note:</strong> 3-VP is primarily sold in research/lab quantities. Bulk commercial pricing requires direct RFQ. Prices below compiled from publicly listed or inquirable sources (2025–2026). Cold-chain logistics add significantly to India landed cost.</div>
+
+  <div class="card">
+    <h3>Price by Quantity Scale</h3>
+    <div class="tbl-wrap">
+    <table>
+      <tr><th>Quantity Scale</th><th>Price Range (USD)</th><th>Approx. INR Equivalent</th><th>Grade</th><th>Source</th></tr>
+      <tr><td><strong>Small (1–10 g) — Lab / Reference</strong></td><td>USD 150–500/g (certified reference standard)<br>USD 50–150/g (research grade)</td><td>₹12,000–₹41,000/g (reference)<br>₹4,000–₹12,500/g (research)</td><td>≥98% (GC), stabilized with TBC</td><td><a href="https://www.lgcstandards.com/US/en/p/TRC-V453305" target="_blank">LGC Standards</a> | <a href="https://www.scbt.com/p/3-vinylphenol-620-18-8" target="_blank">Santa Cruz Biotech</a> | <a href="https://www.tcichemicals.com/IN/en/p/V0187" target="_blank">TCI India</a></td></tr>
+      <tr><td><strong>Medium (100 g – 1 kg) — CRO / Pilot</strong></td><td>USD 500–2,000/kg (estimated; RFQ basis)</td><td>~₹41,000–₹1,65,000/kg</td><td>≥95–98%</td><td>Estimated from comparable specialty phenolic monomers. RFQ from Chinese suppliers required. Ref: <a href="https://www.chemicalbook.com/ChemicalProductProperty_EN_CB61480739.htm" target="_blank">ChemicalBook</a></td></tr>
+      <tr><td><strong>Large (&gt;10 kg / MT) — Bulk Commercial</strong></td><td>USD 200–600/kg (estimated; very limited supply)</td><td>~₹16,500–₹50,000/kg</td><td>Technical / ≥95%</td><td>Proxy from p-VP bulk pricing (~USD 426/kg avg per QYResearch 2024); m-isomer likely at premium. Ref: <a href="https://www.openpr.com/news/4346768/poly-4-vinylphenol-market-expands-with-rising-photoresist" target="_blank">QYResearch, Jan 2026</a></td></tr>
+    </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Price Trend &amp; India Cost Factors</h3>
+    <div class="tbl-wrap">
+    <table>
+      <tr><th>Metric</th><th>Assessment</th></tr>
+      <tr><td>Trend direction</td><td><span class="tag t-amber">Stable to Increasing</span></td></tr>
+      <tr><td>Driver</td><td>Growing semiconductor demand for poly(VP) photoresist bases; limited number of manufacturers; specialty nature of m-isomer</td></tr>
+      <tr><td>India import cost additions</td><td>Add ~15–25% to FOB price for freight, insurance, customs duty, and cold-chain logistics; GST 18% applicable on specialty chemicals</td></tr>
+      <tr><td>Currency risk</td><td>USD/INR fluctuation significant for import pricing — hedge where possible on larger orders</td></tr>
+    </table>
+    </div>
+  </div>
+</div>
+
+<!-- ─── SECTION 6 ─── -->
+<div class="section" id="s6">
+  <div class="sec-header">
+    <div class="sec-num">06</div>
+    <div class="sec-title">Regulatory, Licensing &amp; <span>Compliance</span></div>
+  </div>
+
+  <div class="card">
+    <h3>Global Regulatory Table</h3>
+    <div class="tbl-wrap">
+    <table>
+      <tr><th>Country / Region</th><th>Regulatory Body</th><th>Classification</th><th>License / Permit Required</th><th>Certification Required</th><th>Key Restrictions</th><th>Source</th></tr>
+      <tr class="india-row">
+        <td><strong>🇮🇳 INDIA</strong></td>
+        <td>CPCB / State PCBs; DGFT; MoEFCC; BIS; CDSCO (if pharma use)</td>
+        <td>Not specifically scheduled / controlled; classified as irritant / hazardous chemical per MSIHC Rules 1989</td>
+        <td>IEC (Import Export Code from DGFT); Hazardous Chemicals handling license under MSIHC Rules 1989 (if above threshold); Factory License under Factories Act</td>
+        <td>ISO 9001 for commercial supply; GMP (CDSCO Schedule M) if supplying pharma API use; BIS mark not mandatory</td>
+        <td>MSDS mandatory; GHS labeling; cold-chain storage at –20°C; Pollution Control NOC for manufacturing</td>
+        <td><a href="https://chemindia.chemicals.gov.in/LandingPage/Home/HazardousClassification" target="_blank">ChemIndia MoC&amp;F</a></td>
+      </tr>
+      <tr>
+        <td><strong>🇺🇸 USA</strong></td>
+        <td>EPA (TSCA); FDA (if pharma); OSHA</td>
+        <td>Listed on TSCA Inventory; Hazardous material — irritant / sensitizer class</td>
+        <td>TSCA compliance (manufacturing notification if new use); FDA IND/NDA process if as API; DEA not applicable</td>
+        <td>OSHA HazCom (GHS-aligned SDS); EPA TSCA Section 6 compliance</td>
+        <td>No significant restrictions for research/industrial use; GHS labeling mandatory</td>
+        <td><a href="https://comptox.epa.gov/dashboard/DTXSID00211033" target="_blank">EPA CompTox</a></td>
+      </tr>
+      <tr>
+        <td><strong>🇪🇺 European Union</strong></td>
+        <td>ECHA (REACH); CLP Regulation</td>
+        <td>Registered on ECHA; No SVHC status found; CLP: Skin irritant, Eye irritant</td>
+        <td>REACH Registration (if import/manufacture &gt;1 tonne/year); CLP notification to C&amp;L Inventory</td>
+        <td>CE compliance for formulated products; SDS per REACH Annex II; GHS-CLP labeling</td>
+        <td>No specific authorization requirement; standard chemicals trade rules apply</td>
+        <td><a href="https://echa.europa.eu/information-on-chemicals" target="_blank">ECHA</a></td>
+      </tr>
+      <tr>
+        <td><strong>🇨🇳 China</strong></td>
+        <td>MEE; MIIT; China NMPA</td>
+        <td>Subject to New Chemical Substances Management Regulation (MEP Order 7); Standard industrial chemical</td>
+        <td>Chemical substance registration if new to China inventory; Standard import/export documentation; NMPA approval if pharma API</td>
+        <td>China GBZ/CLP alignment; SDS in Mandarin; standard chemical trade certification</td>
+        <td>China is primary manufacturer — monitor evolving China chemical export restrictions</td>
+        <td>China MEE regulations</td>
+      </tr>
+      <tr>
+        <td><strong>🇯🇵 Japan</strong></td>
+        <td>METI; MHLW; JETOC</td>
+        <td>Listed on ENCS (Existing &amp; New Chemical Substances) inventory; No specific restriction</td>
+        <td>Chemical Substances Control Law (CSCL) compliance; Notification if new industrial use</td>
+        <td>PRTR reporting if used above threshold volumes</td>
+        <td>Standard specialty chemical trade regulations</td>
+        <td>Japan METI / ENCS registry</td>
+      </tr>
+    </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>🇮🇳 India — Detailed Regulatory Sub-Section</h3>
+    <div class="tbl-wrap">
+    <table>
+      <tr><th>Requirement</th><th>Details</th></tr>
+      <tr class="india-row"><td><strong>Manufacturing License</strong></td><td>Factory License from State Factories Inspectorate; Environment Clearance (EC) under EIA Notification if above threshold; Consent to Establish &amp; Consent to Operate from State PCB</td></tr>
+      <tr class="india-row"><td><strong>Import Permission</strong></td><td>IEC mandatory; No specific NOC required (non-scheduled chemical); DGFT policy: Free to import under ITC-HS 2907 19 90. Customs duty applies (Basic Customs Duty + IGST). Cold-chain compliance must be documented.</td></tr>
+      <tr class="india-row"><td><strong>Export Permission</strong></td><td>IEC + Export Declaration; No SCOMET restriction expected (non-strategic chemical); DGFT notification compliance</td></tr>
+      <tr class="india-row"><td><strong>Storage &amp; Handling</strong></td><td>MSIHC Rules 1989 compliance; SDS mandatory; Flammable liquid storage rules apply (flash point ~103°C); TBC-stabilized stock required; cold storage –20°C</td></tr>
+      <tr class="india-row"><td><strong>Pharma Supply</strong></td><td>If sold as API intermediate to pharma manufacturers: CDSCO Drug License applicable; GMP compliance under Schedule M</td></tr>
+    </table>
+    </div>
+    <div class="alert success"><span class="alert-icon">✅</span><strong>Summary (India):</strong> 3-Vinylphenol is NOT a scheduled/controlled drug or restricted chemical in India. It can be legally imported, stored, and traded with standard chemical company registrations (IEC, GST, Factory License). For pharmaceutical supply, GMP and CDSCO Drug License are additionally required.</div>
+  </div>
+</div>
+
+<!-- ─── SECTION 7 ─── -->
+<div class="section" id="s7">
+  <div class="sec-header">
+    <div class="sec-num">07</div>
+    <div class="sec-title">Potential Customers &amp; <span>Target Companies</span></div>
+  </div>
+
+  <div class="card">
+    <h3>7A — Indian Target Companies</h3>
+    <div class="tbl-wrap">
+    <table>
+      <tr><th>Company</th><th>Segment</th><th>Location</th><th>Why a Target</th><th>Website</th></tr>
+      <tr><td><strong>Divi's Laboratories Ltd.</strong></td><td>API / Pharma</td><td>Hyderabad</td><td>Major phenylephrine &amp; sympathomimetic API manufacturer; potential buyer of 3-VP as upstream intermediate</td><td>divislabs.com</td></tr>
+      <tr><td><strong>IPCA Laboratories Ltd.</strong></td><td>API / Pharma</td><td>Mumbai</td><td>Produces cardiovascular APIs; potential user of norfenefrine/etilefrine intermediates</td><td>ipca.com</td></tr>
+      <tr><td><strong>Morepen Laboratories Ltd.</strong></td><td>API / Pharma</td><td>Baddi, HP</td><td>Produces etilefrine and sympathomimetic APIs — direct 3-VP consumer</td><td>morepen.com</td></tr>
+      <tr><td><strong>Sun Pharmaceutical Industries</strong></td><td>Pharma (API + Formulations)</td><td>Mumbai</td><td>Large NSAID &amp; cardiovascular portfolio; R&amp;D for new API intermediates</td><td>sunpharma.com</td></tr>
+      <tr><td><strong>PI Industries Ltd.</strong></td><td>Agrochemicals</td><td>Gurugram</td><td>Custom synthesis and agrochemical intermediates; potential buyer for vinylphenol derivatives in fungicide programs</td><td>piindustries.com</td></tr>
+      <tr><td><strong>Shilpa Medicare Ltd.</strong></td><td>API / Pharma</td><td>Raichur, Karnataka</td><td>Produces vinylphenol isomers (4-VP); natural extension to 3-VP supply relationship</td><td>shilpamedicare.com</td></tr>
+      <tr><td><strong>Syngene International Ltd.</strong></td><td>CRO</td><td>Bengaluru</td><td>Contract research for pharma clients; uses specialty intermediates for custom synthesis programs</td><td>syngeneintl.com</td></tr>
+      <tr><td><strong>Neuland Laboratories Ltd.</strong></td><td>API / Pharma</td><td>Hyderabad</td><td>Complex API synthesis; potential buyer for specialty pharma intermediates</td><td>neulandlabs.com</td></tr>
+      <tr><td><strong>Tata Electronics / ISMC</strong></td><td>Semiconductor</td><td>Gujarat / Karnataka</td><td>Emerging semiconductor fabs — future photoresist chemical demand including poly(VP)</td><td>tataelectronics.com</td></tr>
+      <tr><td><strong>Aditya Birla Chemicals</strong></td><td>Specialty Chemicals / Resins</td><td>Mumbai / Taloja</td><td>Phenolic resin manufacturer; potential user for vinylphenol-based specialty resins</td><td>adityabirla.com</td></tr>
+      <tr><td><strong>Aarti Industries Ltd.</strong></td><td>Specialty Chemicals</td><td>Vapi, Gujarat</td><td>Phenol derivatives and specialty chemical manufacturer; potential custom synthesis client</td><td>aarti-industries.com</td></tr>
+      <tr><td><strong>Laurus Labs Ltd.</strong></td><td>API / Pharma CRO</td><td>Hyderabad</td><td>API synthesis and CDMO — potential buyer for specialty intermediates in cardiovascular drug programs</td><td>lauruslabs.com</td></tr>
+    </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>7B — Global Target Companies</h3>
+    <div class="tbl-wrap">
+    <table>
+      <tr><th>Company</th><th>Country</th><th>Segment</th><th>Why a Target</th></tr>
+      <tr><td><strong>Shin-Etsu Chemical</strong></td><td>Japan</td><td>Specialty Chemicals / Photoresist Polymers</td><td>Major producer of poly(VP) for photoresists; potential buyer of 3-VP monomer</td></tr>
+      <tr><td><strong>Maruzen Petrochemical</strong></td><td>Japan</td><td>Polymer Monomers</td><td>Established vinylphenol polymer producer</td></tr>
+      <tr><td><strong>Nippon Soda Co., Ltd.</strong></td><td>Japan</td><td>Fine Chemicals / Photoresist Resins</td><td>Listed among top poly(VP) market players; monomer buyer</td></tr>
+      <tr><td><strong>JSR Corporation</strong></td><td>Japan</td><td>Semiconductor Materials</td><td>Top photoresist manufacturer globally; major downstream consumer</td></tr>
+      <tr><td><strong>Boehringer Ingelheim</strong></td><td>Germany</td><td>Pharma</td><td>Etilefrine/etilephrine commercial producer — upstream 3-VP buyer</td></tr>
+      <tr><td><strong>BASF SE</strong></td><td>Germany</td><td>Agrochemicals / Specialty Chemicals</td><td>Fungicide active ingredient programs using vinylphenol derivatives</td></tr>
+      <tr><td><strong>Bayer CropScience</strong></td><td>Germany</td><td>Agrochemicals</td><td>Fungicide synthesis programs documented using chloro-vinylphenol intermediates</td></tr>
+      <tr><td><strong>Robinson Brothers Ltd.</strong></td><td>UK</td><td>Specialty Chemicals</td><td>Listed vinylphenol supplier/producer; competitor &amp; potential sourcing partner</td></tr>
+      <tr><td><strong>Cambrex Corporation</strong></td><td>USA</td><td>API Manufacturing / CDMO</td><td>Phenylephrine API manufacturer — potential upstream 3-VP buyer</td></tr>
+      <tr><td><strong>Sigma-Aldrich (Merck KGaA)</strong></td><td>Germany</td><td>Lab Chemicals / Research Reagents</td><td>Catalog distributor; large-volume procurement from specialty chemical suppliers</td></tr>
+    </table>
+    </div>
+  </div>
+</div>
+
+<!-- ─── SECTION 8 ─── -->
+<div class="section" id="s8">
+  <div class="sec-header">
+    <div class="sec-num">08</div>
+    <div class="sec-title">Strategic Business <span>Frameworks</span></div>
+  </div>
+
+  <!-- SWOT -->
+  <div class="card">
+    <h3>8A — SWOT Analysis</h3>
+    <div class="swot">
+      <div class="swot-cell sw-s">
+        <h4>💪 Strengths</h4>
+        <ul>
+          <li>India is a major cardanol (CNSL) producer — raw material advantage for bio-based synthesis</li>
+          <li>Existing relationships across pharma, agrochemical, and specialty chemical verticals</li>
+          <li>Company capabilities span R&amp;D, CRO, import-export — multiple entry modes available</li>
+          <li>Low regulatory barriers for import and domestic trade</li>
+          <li>Niche product — virtually no Indian competition currently</li>
+        </ul>
+      </div>
+      <div class="swot-cell sw-w">
+        <h4>⚠ Weaknesses</h4>
+        <ul>
+          <li>Zero domestic manufacturing base — import-dependent initially</li>
+          <li>High manufacturing complexity (polymerization risk, cold-chain requirements)</li>
+          <li>Expensive Pd/Ru catalysts for green route require specialist expertise</li>
+          <li>Very limited trade data — demand harder to validate with precision</li>
+          <li>Small niche market limits near-term revenue potential</li>
+        </ul>
+      </div>
+      <div class="swot-cell sw-o">
+        <h4>🚀 Opportunities</h4>
+        <ul>
+          <li>India Semiconductor Mission — new photoresist demand (Tata, Micron fabs)</li>
+          <li>Pharma companies (Divi's, IPCA, Laurus) growing API synthesis needing upstream intermediates</li>
+          <li>Bio-based cardanol route aligns with green chemistry &amp; ESG mandates</li>
+          <li>No significant Indian supplier — first-mover advantage possible</li>
+          <li>Export to Japan/EU pharma seeking non-China alternatives</li>
+          <li>Growing CRO/CDMO sector needs specialty intermediates for custom synthesis</li>
+        </ul>
+      </div>
+      <div class="swot-cell sw-t">
+        <h4>⚡ Threats</h4>
+        <ul>
+          <li>China dominates supply (80–85%) — aggressive pricing risk</li>
+          <li>Polymerization stability challenges increase logistics and QC costs</li>
+          <li>m-isomer (3-VP) is less commercially established than p-isomer (4-VP)</li>
+          <li>Market size uncertainty — limited public data makes sizing difficult</li>
+          <li>Evolving China chemical export restrictions could disrupt supply chain</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- PORTER'S -->
+  <div class="card">
+    <h3>8B — Porter's Five Forces</h3>
+    <div class="porter-grid">
+      <div class="porter-card p-med">
+        <h4>Competitive Rivalry</h4>
+        <div class="p-rating">● MEDIUM</div>
+        <p style="font-size:12px">Limited global suppliers (56 total; ~52 Chinese). Competition concentrated in China. Virtually no Indian domestic competition — low rivalry in India market.</p>
+      </div>
+      <div class="porter-card p-med">
+        <h4>Threat of New Entrants</h4>
+        <div class="p-rating">● MEDIUM</div>
+        <p style="font-size:12px">High technical barriers (polymerization control, catalyst expertise, cold-chain). Chinese manufacturers can scale. India entry feasible via import → manufacturing pathway.</p>
+      </div>
+      <div class="porter-card p-high">
+        <h4>Bargaining Power of Suppliers</h4>
+        <div class="p-rating">● HIGH</div>
+        <p style="font-size:12px">Supply highly concentrated in China. Very few alternative global sources. Cold-chain and stability requirements narrow choices further. China export policy is an active risk.</p>
+      </div>
+      <div class="porter-card p-med">
+        <h4>Bargaining Power of Buyers</h4>
+        <div class="p-rating">● LOW–MEDIUM</div>
+        <p style="font-size:12px">Pharma buyers need specific purity — limited substitution. Larger buyers (Shin-Etsu, JSR) have leverage. Research buyers price-sensitive but low volume.</p>
+      </div>
+      <div class="porter-card p-low">
+        <h4>Threat of Substitutes</h4>
+        <div class="p-rating">● LOW</div>
+        <p style="font-size:12px">For pharma: 3-VP provides the meta-hydroxyphenyl skeleton with high specificity — not easily substituted. For photoresist: p-VP (4-VP) is more established but serves different isomer applications.</p>
+      </div>
+      <div class="porter-card p-med">
+        <h4>Overall Attractiveness</h4>
+        <div class="p-rating">● MODERATE–FAVORABLE</div>
+        <p style="font-size:12px">Niche specialty chemical with clear application pull in high-value sectors. Favorable for a company with pharma/electronics industry relationships and technical capability.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- PESTLE -->
+  <div class="card">
+    <h3>8C — PESTLE Analysis</h3>
+    <div class="pestle-grid">
+      <div class="pestle-card">
+        <h4>🏛 Political</h4>
+        <ul>
+          <li>India's Semiconductor Mission (PLI for electronics) creates future demand pull</li>
+          <li>China-sourcing geopolitical risk — high concentration a concern</li>
+          <li>"Make in India" push incentivizes domestic chemical production</li>
+          <li>DGFT import policies stable for this product category</li>
+        </ul>
+      </div>
+      <div class="pestle-card">
+        <h4>📊 Economic</h4>
+        <ul>
+          <li>INR/USD volatility adds import cost unpredictability</li>
+          <li>India pharma sector growing at ~10% — upstream demand increases</li>
+          <li>Semiconductor capex in India (Tata, Micron) — long-term demand signal</li>
+          <li>Global phenolic resin market growing at ~4% CAGR — stable downstream pull</li>
+        </ul>
+      </div>
+      <div class="pestle-card">
+        <h4>👥 Social</h4>
+        <ul>
+          <li>Growing cardiovascular health awareness — demand for phenylephrine/etilefrine drugs</li>
+          <li>Electronics consumption growing in India — indirect pull for semiconductor materials</li>
+          <li>ESG / sustainability focus driving interest in bio-based cardanol route</li>
+        </ul>
+      </div>
+      <div class="pestle-card">
+        <h4>🔬 Technological</h4>
+        <ul>
+          <li>Green chemistry route (cardanol ethenolysis) technically validated at 65–78% yield</li>
+          <li>Photolithography advancing to EUV — poly(VP) remains relevant for legacy nodes</li>
+          <li>Organic electronics (OTFT, flexible displays) as emerging application</li>
+          <li>Enzymatic / biocatalytic routes for 3-VP gaining research attention</li>
+        </ul>
+      </div>
+      <div class="pestle-card">
+        <h4>⚖️ Legal &amp; Regulatory</h4>
+        <ul>
+          <li>No Schedule H/X drug control in India — simplifies commercial pathway</li>
+          <li>EU REACH registration required for &gt;1 tonne/year — manageable cost</li>
+          <li>GMP compliance needed for pharma customers</li>
+          <li>China's evolving chemical export restrictions — active risk to monitor</li>
+        </ul>
+      </div>
+      <div class="pestle-card">
+        <h4>🌿 Environmental</h4>
+        <ul>
+          <li>Cardanol-based bio-route is environmentally superior — aligns with green chemistry</li>
+          <li>Phenol-class chemicals require PCB compliance for manufacturing</li>
+          <li>Cold-chain requirement has energy / carbon footprint implications</li>
+          <li>Bio-derived side products (1-octene, propene) are commercially valuable</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- BCG -->
+  <div class="card">
+    <h3>8D — BCG Matrix Classification</h3>
+    <div class="bcg-grid">
+      <div class="bcg-cell bcg-star">
+        <h4>⭐ STAR</h4>
+        <p style="font-size:12px">4-Vinylphenol (p-isomer) — established market, high growth semiconductor demand</p>
+      </div>
+      <div class="bcg-cell bcg-qm" style="border:3px solid #ff6f00">
+        <h4>❓ QUESTION MARK — OUR POSITION</h4>
+        <p style="font-size:12px"><strong>3-VP (m-VP)</strong> — High-growth end markets (pharma, semiconductor) but low current market share. Investment required to move toward Star status. Viable if anchor customers secured.</p>
+      </div>
+      <div class="bcg-cell bcg-cow">
+        <h4>🐄 CASH COW</h4>
+        <p style="font-size:12px">Standard phenolic resins — stable but low growth</p>
+      </div>
+      <div class="bcg-cell bcg-dog">
+        <h4>🐕 DOG</h4>
+        <p style="font-size:12px">Commodity phenol — low growth, low share</p>
+      </div>
+    </div>
+    <p style="margin-top:12px;font-size:13px">3-VP is a <strong>Question Mark</strong> — operating in high-growth end markets but with low current commercial presence. Strategic decision: invest to move toward "Star" — warranted if a clear pharma or electronics customer can be secured.</p>
+  </div>
+
+  <!-- ANSOFF -->
+  <div class="card">
+    <h3>8E — Ansoff Matrix — Recommended Strategy</h3>
+    <div class="ansoff-grid">
+      <div class="ansoff-card a-no">
+        <h4>Market Penetration</h4>
+        <p style="font-size:12px">Sell existing product to existing market — <strong>Not applicable</strong> — no current presence in 3-VP</p>
+        <span class="tag t-gray">Not Applicable</span>
+      </div>
+      <div class="ansoff-card a-yes">
+        <h4>✅ Market Development — RECOMMENDED</h4>
+        <p style="font-size:12px">Leverage existing pharma/agro customer relationships to introduce 3-VP as a new specialty product. Lowest risk entry strategy.</p>
+        <span class="tag t-green">Recommended — Immediate</span>
+      </div>
+      <div class="ansoff-card a-yes">
+        <h4>✅ Product Development — MEDIUM-TERM</h4>
+        <p style="font-size:12px">Develop India-made bio-based 3-VP via cardanol route — differentiated, sustainable product for existing pharma/specialty customer base.</p>
+        <span class="tag t-green">Recommended — Medium-term</span>
+      </div>
+      <div class="ansoff-card a-warn">
+        <h4>⚠ Diversification — AVOID INITIALLY</h4>
+        <p style="font-size:12px">New product + new market — high risk. Consider only after supply credibility and customer base are established.</p>
+        <span class="tag t-amber">Long-term / Cautious</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- VALUE CHAIN -->
+  <div class="card">
+    <h3>8F — Value Chain Analysis — Where Our Company Can Participate</h3>
+    <div class="vc-wrap">
+      <div class="vc-step active">Raw Material<br>(Cardanol/CNSL)<br>🌰</div>
+      <div class="vc-arrow">→</div>
+      <div class="vc-step active">Synthesis /<br>Manufacturing<br>(Medium-term)</div>
+      <div class="vc-arrow">→</div>
+      <div class="vc-step active">Sourcing &amp;<br>Import<br>(Immediate)</div>
+      <div class="vc-arrow">→</div>
+      <div class="vc-step active">Quality Testing<br>&amp; CRO Supply<br>(Immediate)</div>
+      <div class="vc-arrow">→</div>
+      <div class="vc-step">Domestic<br>Distribution</div>
+      <div class="vc-arrow">→</div>
+      <div class="vc-step active">Export /<br>Global Supply</div>
+      <div class="vc-arrow">→</div>
+      <div class="vc-step">End Customer<br>(Pharma/Semicon/<br>Agro)</div>
+    </div>
+    <p style="font-size:12px;color:#78909c;margin-top:6px">Blue = Recommended participation | Gray = Customer or partner territory</p>
+    <div class="tbl-wrap" style="margin-top:12px">
+    <table>
+      <tr><th>Value Chain Stage</th><th>Opportunity</th><th>Timeline</th></tr>
+      <tr class="india-row"><td>Raw Material (Cardanol)</td><td>India sourcing advantage — CNSL/Cardanol procurement for domestic manufacturing</td><td>Medium-term</td></tr>
+      <tr><td>Sourcing &amp; Import</td><td>Source from Chinese/Japanese suppliers; cold-chain maintained; quality-assured supply to Indian customers</td><td>Immediate</td></tr>
+      <tr><td>Quality Testing / CRO</td><td>Offer 3-VP supply + characterization for pharma R&amp;D clients</td><td>Immediate</td></tr>
+      <tr><td>Export</td><td>Re-export to SE Asia / Middle East; direct export if manufacturer; Japan/EU non-China demand</td><td>Short-to-medium term</td></tr>
+      <tr><td>Manufacturing</td><td>Cardanol ethenolysis — bio-based, India-advantaged; requires CapEx and catalyst expertise</td><td>Long-term (2–4 years)</td></tr>
+    </table>
+    </div>
+  </div>
+</div>
+
+<!-- ─── SECTION 9 ─── -->
+<div class="section" id="s9">
+  <div class="sec-header">
+    <div class="sec-num">09</div>
+    <div class="sec-title">Feasibility Summary &amp; <span>Management Recommendation</span></div>
+  </div>
+
+  <div class="rec-box">
+    <h3>Overall Feasibility Assessment</h3>
+    <div class="rec-verdict">✅ CONDITIONAL — Recommended for Entry</div>
+    <p>3-Vinylphenol (m-VP) is a <strong>high-value specialty chemical with clear application pull</strong> in pharmaceuticals (API intermediates for sympathomimetics and NSAIDs), specialty polymers, and emerging semiconductor/photoresist applications. However, it is a niche product with a small immediate market, high handling complexity, and currently no domestic Indian competition or production — making the timing favorable for a first-mover.</p>
+  </div>
+
+  <div class="card">
+    <h3>Recommended Business Mode (Priority Order)</h3>
+    <div class="tbl-wrap">
+    <table>
+      <tr><th>Mode</th><th>Recommendation</th><th>Rationale</th></tr>
+      <tr class="india-row"><td>🔵 <strong>Import &amp; Domestic Trading</strong></td><td><span class="tag t-green">✅ Start Immediately</span></td><td>Lowest capital requirement; test demand with Indian pharma &amp; research labs; establish supply chain credibility</td></tr>
+      <tr class="india-row"><td>🔵 <strong>Sourcing &amp; Marketing</strong></td><td><span class="tag t-green">✅ Start Immediately</span></td><td>Identify 3–5 anchor customers (Divi's, IPCA, Syngene, Laurus); supply on RFQ basis from verified Chinese/Japanese sources</td></tr>
+      <tr><td>🟡 <strong>CRO / R&amp;D Support</strong></td><td><span class="tag t-blue">✅ Short-term</span></td><td>Supply 98%+ purity 3-VP with CoA to pharma R&amp;D and CRO customers for phenylephrine/etilefrine route development</td></tr>
+      <tr><td>🟡 <strong>Export</strong></td><td><span class="tag t-amber">⚡ Opportunistic</span></td><td>If sourcing at competitive rates, re-export to SE Asia or supply Japan/European pharma seeking non-China alternatives</td></tr>
+      <tr><td>🔴 <strong>Manufacturing</strong></td><td><span class="tag t-gray">⏳ Long-term (3–5 years)</span></td><td>Only viable after customer base established; cardanol-based green route must be financially modeled; consider CSIR/IIT technical partnership</td></tr>
+    </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Key Risks to Monitor</h3>
+    <div class="tbl-wrap">
+    <table>
+      <tr><th>Risk</th><th>Level</th><th>Mitigation</th></tr>
+      <tr><td>China supply concentration (~80–85% source)</td><td><span class="tag t-red">HIGH</span></td><td>Qualify 2–3 suppliers; maintain safety stock with cold-chain; explore Japan/UK alternatives</td></tr>
+      <tr><td>Small market size — revenue ceiling</td><td><span class="tag t-amber">MEDIUM</span></td><td>Position as high-margin specialty play, not volume commodity</td></tr>
+      <tr><td>Cold-chain logistics &amp; stability</td><td><span class="tag t-amber">MEDIUM</span></td><td>Invest in –20°C storage; use TBC-stabilized stock; minimize transit time</td></tr>
+      <tr><td>Technical complexity for manufacturing</td><td><span class="tag t-red">HIGH</span></td><td>Do not rush to manufacture; develop technical partnership or hire specialist chemist first</td></tr>
+      <tr><td>Customer development timeline (pharma approval cycles)</td><td><span class="tag t-amber">MEDIUM</span></td><td>Start with research/CRO customers; pharma manufacturer qualification is 6–18 months</td></tr>
+    </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Suggested Next Steps</h3>
+    <div class="steps">
+      <div class="step-item"><strong>Customer Validation (Month 1–2)</strong> — Approach 5 pharmaceutical companies (Divi's, IPCA, Laurus Labs, Syngene, Neuland) to assess interest and RFQ quantities</div>
+      <div class="step-item"><strong>Supplier Qualification (Month 1–3)</strong> — Identify and qualify 2–3 Chinese suppliers (Cangzhou Enke and others); obtain CoA, MSDS, and competitive pricing</div>
+      <div class="step-item"><strong>Logistics Setup (Month 2–4)</strong> — Arrange cold-chain storage (–20°C); finalize freight forwarding with temperature-controlled shipment capability</div>
+      <div class="step-item"><strong>Trial Import (Month 3–6)</strong> — Place trial import of 1–5 kg; supply to 1–2 anchor customers; validate quality and customer acceptance</div>
+      <div class="step-item"><strong>Manufacturing Feasibility Study (Month 6–12)</strong> — Commission technical feasibility on bio-based synthesis from cardanol; engage IIT/CSIR or specialized consultancy</div>
+      <div class="step-item"><strong>India Market Development</strong> — Participate in CPhI India; list product in pharma intermediate directories; build brand as quality 3-VP supplier</div>
+    </div>
+  </div>
+</div>
+
+<!-- ─── SECTION 10 ─── -->
+<div class="section" id="s10">
+  <div class="sec-header">
+    <div class="sec-num">10</div>
+    <div class="sec-title">Sources &amp; <span>References</span></div>
+  </div>
+  <div class="card">
+    <ul class="ref-list">
+      <li>PubChem — 3-Vinylphenol, CID 3013921 | National Library of Medicine, NIH | <a href="https://pubchem.ncbi.nlm.nih.gov/compound/3-Vinylphenol" target="_blank">https://pubchem.ncbi.nlm.nih.gov/compound/3-Vinylphenol</a></li>
+      <li>ChemicalBook — m-Vinylphenol (CAS 620-18-8) | Accessed June 2026 | <a href="https://www.chemicalbook.com/ChemicalProductProperty_EN_CB61480739.htm" target="_blank">https://www.chemicalbook.com/ChemicalProductProperty_EN_CB61480739.htm</a></li>
+      <li>GuideChem Encyclopedia — 3-Vinylphenol | 2022 | <a href="https://www.guidechem.com/amp/encyclopedia/3-vinylphenol-dic489797.html" target="_blank">https://www.guidechem.com/amp/encyclopedia/3-vinylphenol-dic489797.html</a></li>
+      <li>TCI Chemicals India — Product V0187 (3-Vinylphenol ≥98.0% GC, stabilized with TBC) | <a href="https://www.tcichemicals.com/IN/en/p/V0187" target="_blank">https://www.tcichemicals.com/IN/en/p/V0187</a></li>
+      <li>Santa Cruz Biotechnology — 3-Vinylphenol (CAS 620-18-8) | <a href="https://www.scbt.com/p/3-vinylphenol-620-18-8" target="_blank">https://www.scbt.com/p/3-vinylphenol-620-18-8</a></li>
+      <li>BenchChem Technical Guide — "An In-depth Technical Guide to 3-Vinylphenol" | December 2025 | <a href="https://www.benchchem.com/product/b127234" target="_blank">https://www.benchchem.com/product/b127234</a></li>
+      <li>Takeshima H. et al. — "Bio-based vinylphenol family: Synthesis via decarboxylation of naturally occurring cinnamic acids" | Journal of Polymer Science, 2020 | <a href="https://onlinelibrary.wiley.com/doi/full/10.1002/pola.29453" target="_blank">https://onlinelibrary.wiley.com/doi/full/10.1002/pola.29453</a></li>
+      <li>US Patent 5959051 — "Process for preparing vinylphenol polymers and stabilized compositions" | USPTO | <a href="https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5959051" target="_blank">https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5959051</a></li>
+      <li>US Patent 10618872 — "Process for preparing 3-chloro-2-vinylphenylsulfonates" | USPTO | <a href="https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10618872" target="_blank">https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10618872</a></li>
+      <li>LGC Standards — 3-Vinylphenol Reference Standard (TRC-V453305) | <a href="https://www.lgcstandards.com/US/en/p/TRC-V453305" target="_blank">https://www.lgcstandards.com/US/en/p/TRC-V453305</a></li>
+      <li>Pharmaffiliates Analytics — 3-Vinylphenol (CAS 620-18-8) | India | <a href="https://www.pharmaffiliates.com/en/620-18-8-3-vinylphenol-papst015670.html" target="_blank">https://www.pharmaffiliates.com/en/620-18-8-3-vinylphenol-papst015670.html</a></li>
+      <li>QYResearch via OpenPR — "Poly(4-Vinylphenol) Market Expands with Rising Photoresist Demand Forecast 2025-2031" | January 2026 | <a href="https://www.openpr.com/news/4346768/poly-4-vinylphenol-market-expands-with-rising-photoresist" target="_blank">https://www.openpr.com/news/4346768/poly-4-vinylphenol-market-expands-with-rising-photoresist</a></li>
+      <li>QYResearch via OpenPR — "4-Vinylphenol Market Grow at a CAGR of 16.6%" | November 2025 | <a href="https://www.openpr.com/news/4259800/4-vinylphenol-market-grow-at-a-cagr-of-16-6-innovations" target="_blank">https://www.openpr.com/news/4259800/4-vinylphenol-market-grow-at-a-cagr-of-16-6-innovations</a></li>
+      <li>24ChemicalResearch — "Global 4-Vinylphenol Market Outlook and Forecast 2025-2032" | <a href="https://www.24chemicalresearch.com/reports/205711/global-vinylphenol-forecast-market" target="_blank">https://www.24chemicalresearch.com/reports/205711/global-vinylphenol-forecast-market</a></li>
+      <li>Verified Market Reports — "4-Vinylphenol Market Size &amp; Insights 2033" | March 2025 | <a href="https://www.verifiedmarketreports.com/product/4-vinylphenol-market/" target="_blank">https://www.verifiedmarketreports.com/product/4-vinylphenol-market/</a></li>
+      <li>Valuates Reports — "Global and India Photoresist Chemicals Market" | <a href="https://reports.valuates.com/market-reports/QYRE-Auto-17M16105/global-and-india-photoresist-chemicals" target="_blank">https://reports.valuates.com/market-reports/QYRE-Auto-17M16105/global-and-india-photoresist-chemicals</a></li>
+      <li>Polymer Journal (Nature) — "High-Resolution Negative Photoresists Composed of Phenolic Resin and Aromatic Azide" | 1987 | <a href="https://www.nature.com/articles/pj19879" target="_blank">https://www.nature.com/articles/pj19879</a></li>
+      <li>Wikipedia — Norfenefrine | <a href="https://en.wikipedia.org/wiki/Norfenefrine" target="_blank">https://en.wikipedia.org/wiki/Norfenefrine</a></li>
+      <li>Wikipedia — Etilefrine | <a href="https://en.wikipedia.org/wiki/Etilefrine" target="_blank">https://en.wikipedia.org/wiki/Etilefrine</a></li>
+      <li>Wikipedia — Fenoprofen | <a href="https://en.wikipedia.org/wiki/Fenoprofen" target="_blank">https://en.wikipedia.org/wiki/Fenoprofen</a></li>
+      <li>ChemIndia — Hazardous Classification (Ministry of Chemicals &amp; Fertilizers, India) | <a href="https://chemindia.chemicals.gov.in/LandingPage/Home/HazardousClassification" target="_blank">https://chemindia.chemicals.gov.in/LandingPage/Home/HazardousClassification</a></li>
+      <li>ECHA — Information on Chemicals (3-ethenylphenol) | European Chemicals Agency | <a href="https://echa.europa.eu/information-on-chemicals" target="_blank">https://echa.europa.eu/information-on-chemicals</a></li>
+      <li>EPA CompTox Dashboard — 3-Vinylphenol (DTXSID00211033) | <a href="https://comptox.epa.gov/dashboard/DTXSID00211033" target="_blank">https://comptox.epa.gov/dashboard/DTXSID00211033</a></li>
+      <li>Shilpa Pharma — 4-Vinylphenol manufacturer India | <a href="https://shilpapharma.com/product/4-vinylphenol/" target="_blank">https://shilpapharma.com/product/4-vinylphenol/</a></li>
+      <li>Finetech Industry Ltd. — 3-Vinylphenol (CAS 620-18-8) | China | <a href="https://www.finetechnology-ind.com/product/detail/620-18-8" target="_blank">https://www.finetechnology-ind.com/product/detail/620-18-8</a></li>
+      <li>DataIntelo — "Global 4-Vinylphenol Market Report 2025–2033" | January 2025 | <a href="https://dataintelo.com/report/global-4-vinylphenol-market" target="_blank">https://dataintelo.com/report/global-4-vinylphenol-market</a></li>
+    </ul>
+  </div>
+</div>
+
+</div><!-- /content -->
+
+<div class="footer">
+  <strong style="color:#90a4ae">CONFIDENTIAL — INTERNAL USE ONLY</strong><br>
+  <span>Prepared by Market Intelligence &amp; Data Analytics | June 2026</span><br>
+  <span>Based on publicly available secondary sources. Trade data for 3-VP (m-isomer) is limited; estimates flagged accordingly.</span><br>
+  <span style="margin-top:6px;display:block">To export as PDF: Click "Download PDF" in the sidebar, or File → Print → Save as PDF in Chrome</span>
+</div>
+
+</div><!-- /main -->
+
+<script>
+// Active nav highlight on scroll
+const sections = document.querySelectorAll('.section');
+const navLinks = document.querySelectorAll('#sidebar .sb-nav a');
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      navLinks.forEach(l => l.classList.remove('active'));
+      const id = entry.target.id;
+      const active = document.querySelector('#sidebar a[href="#' + id + '"]');
+      if (active) active.classList.add('active');
+    }
+  });
+}, { threshold: 0.2 });
+sections.forEach(s => observer.observe(s));
+</script>
+</body>
+</html>
